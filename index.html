@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Etch A Sketch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Etch-A-Sketch Pad</h1>
+    <div class="controls">
+        <button class="btn" id="black-btn">Classic Black</button>
+        <button class="btn" id="rainbow-btn">Rainbow Mode</button>
+        <button class="btn" id="erase-btn">Eraser</button>
+        <button class="btn" id="clear-btn">Clear Canvas</button>
+    </div>
+    <div class="slider-container">
+        <label for="sizeSlider">Grid Size: <span id="sizeValue">16 x 16</span></label>
+            <input type="range" id="sizeSlider" min="4" max="64" value="16">
+    </div>
+    <div id="sketch-board"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
